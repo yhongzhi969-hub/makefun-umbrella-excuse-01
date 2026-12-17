@@ -1,5 +1,6 @@
 // The umbrella speaks for itself: it did not vanish, it retired.
 // Voice first, then the twist about the taxi appointment from July.
+// Revision: resubmitted with the current kit; entry text unchanged.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
